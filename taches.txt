@@ -1,0 +1,3 @@
+Faire les exercices Python
+Réviser la programmation orientée objet
+Préparer le dépôt GitHub
